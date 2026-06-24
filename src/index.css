@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-playfair: 'Playfair Display', serif;
+    --font-inter: 'Inter', sans-serif;
+
+    --background: 39 47% 96%;
+    --foreground: 0 0% 17%;
+    --card: 39 47% 96%;
+    --card-foreground: 0 0% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 17%;
+    --primary: 25 35% 63%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 10 47% 90%;
+    --secondary-foreground: 0 0% 17%;
+    --muted: 30 10% 94%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 10 47% 90%;
+    --accent-foreground: 0 0% 17%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 80%;
+    --input: 0 0% 80%;
+    --ring: 25 35% 63%;
+    --radius: 0.5rem;
+
+    --chart-1: 25 35% 63%;
+    --chart-2: 10 47% 90%;
+    --chart-3: 0 0% 17%;
+    --chart-4: 0 0% 55%;
+    --chart-5: 39 47% 96%;
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+    --font-display: 'Playfair Display', serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    --sidebar-background: 0 0% 17%;
+    --sidebar-foreground: 39 47% 96%;
+    --sidebar-primary: 25 35% 63%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 22%;
+    --sidebar-accent-foreground: 39 47% 96%;
+    --sidebar-border: 0 0% 30%;
+    --sidebar-ring: 25 35% 63%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-brand-base text-brand-dark font-sans antialiased;
+    font-feature-settings: 'liga' 1, 'calt' 1;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-playfair);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+}
+
+@layer utilities {
+  .ghost-stroke {
+    border: 1px solid rgba(139, 139, 139, 0.2);
+  }
+  .glass-rose {
+    background: rgba(200, 155, 123, 0.12);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+  }
+  .glass-ivory {
+    background: rgba(250, 247, 242, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #C89B7B 0%, #E8C5A8 50%, #C89B7B 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .shimmer {
+    animation: shimmer 0.6s ease-in-out;
+  }
+  .hover-expand {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .hover-expand:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(246, 216, 213, 0.4);
+  }
+  .line-expand::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 1px;
+    background: #C89B7B;
+    transition: width 0.3s ease;
+    margin: 0 auto;
+  }
+  .line-expand:hover::after {
+    width: 100%;
+  }
+  .pulse-blush {
+    animation: pulseBlush 2s ease-in-out infinite;
+  }
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes pulseBlush {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(246, 216, 213, 0.7); }
+  50% { box-shadow: 0 0 0 8px rgba(246, 216, 213, 0); }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #FAF7F2; }
+::-webkit-scrollbar-thumb { background: #C89B7B; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #b8896b; }

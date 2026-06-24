@@ -1,0 +1,38 @@
+{
+  "name": "CartItem",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "product_image": {
+      "type": "string"
+    },
+    "variant": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": "number",
+      "default": 1
+    },
+    "price_usd": {
+      "type": "number"
+    },
+    "price_lkr": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "quantity",
+    "price_usd",
+    "price_lkr"
+  ]
+}

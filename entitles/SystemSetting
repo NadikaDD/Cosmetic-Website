@@ -1,0 +1,30 @@
+{
+  "name": "SystemSetting",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "general",
+        "currency",
+        "seo",
+        "notification",
+        "backup"
+      ],
+      "default": "general"
+    }
+  },
+  "required": [
+    "key",
+    "value"
+  ]
+}

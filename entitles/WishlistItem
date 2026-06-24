@@ -1,0 +1,28 @@
+{
+  "name": "WishlistItem",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "product_image": {
+      "type": "string"
+    },
+    "price_usd": {
+      "type": "number"
+    },
+    "price_lkr": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name"
+  ]
+}

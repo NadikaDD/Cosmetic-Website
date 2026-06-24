@@ -1,0 +1,100 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "short_description": {
+      "type": "string"
+    },
+    "base_price_usd": {
+      "type": "number"
+    },
+    "base_price_lkr": {
+      "type": "number"
+    },
+    "sale_price_usd": {
+      "type": "number"
+    },
+    "sale_price_lkr": {
+      "type": "number"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "stock": {
+      "type": "number",
+      "default": 0
+    },
+    "low_stock_threshold": {
+      "type": "number",
+      "default": 5
+    },
+    "category_id": {
+      "type": "string"
+    },
+    "brand_id": {
+      "type": "string"
+    },
+    "variants": {
+      "type": "string"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "seo_title": {
+      "type": "string"
+    },
+    "seo_description": {
+      "type": "string"
+    },
+    "avg_rating": {
+      "type": "number",
+      "default": 0
+    },
+    "review_count": {
+      "type": "number",
+      "default": 0
+    },
+    "weight": {
+      "type": "number"
+    },
+    "dimensions": {
+      "type": "string"
+    },
+    "material": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "slug",
+    "base_price_usd",
+    "base_price_lkr",
+    "sku"
+  ]
+}

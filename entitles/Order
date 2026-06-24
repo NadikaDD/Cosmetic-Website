@@ -1,0 +1,112 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "order_number": {
+      "type": "string"
+    },
+    "customer_id": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_email": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "processing",
+        "shipped",
+        "delivered",
+        "cancelled",
+        "refunded"
+      ],
+      "default": "pending"
+    },
+    "total_usd": {
+      "type": "number"
+    },
+    "total_lkr": {
+      "type": "number"
+    },
+    "subtotal_usd": {
+      "type": "number"
+    },
+    "subtotal_lkr": {
+      "type": "number"
+    },
+    "discount_usd": {
+      "type": "number",
+      "default": 0
+    },
+    "discount_lkr": {
+      "type": "number",
+      "default": 0
+    },
+    "shipping_usd": {
+      "type": "number",
+      "default": 0
+    },
+    "shipping_lkr": {
+      "type": "number",
+      "default": 0
+    },
+    "tax_usd": {
+      "type": "number",
+      "default": 0
+    },
+    "tax_lkr": {
+      "type": "number",
+      "default": 0
+    },
+    "currency_used": {
+      "type": "string",
+      "enum": [
+        "USD",
+        "LKR"
+      ],
+      "default": "USD"
+    },
+    "items": {
+      "type": "string"
+    },
+    "shipping_address": {
+      "type": "string"
+    },
+    "billing_address": {
+      "type": "string"
+    },
+    "payment_method": {
+      "type": "string"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "paid",
+        "failed",
+        "refunded"
+      ],
+      "default": "pending"
+    },
+    "tracking_number": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "coupon_code": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "order_number",
+    "customer_name",
+    "customer_email",
+    "total_usd",
+    "total_lkr"
+  ]
+}
